@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm an Environmental Engineering student at Cornell University's College of Agriculture and Life Sciences interested in environmental remediation, water resources, and sustainable infrastructure. I'm looking for opportunities to learn how to design urban infrastructure for climate resilience. 
