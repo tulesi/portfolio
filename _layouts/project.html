@@ -14,9 +14,9 @@ layout: default
   <h1>{{ page.title }}</h1>
 
   {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
-
-  <img class="project-hero" src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}">
-
+{% if page.image %}
+  <img class="project-hero" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}">
+{% endif %}
   {{ content }}
 
   <a href="{{ "/projects/" | relative_url }}" class="back-link">
